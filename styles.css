@@ -1,0 +1,718 @@
+
+@font-face {
+    font-family: 'Bebas';
+    src: url('../assets/fonts/bebasneue_bold-webfont.eot');
+    src: url('../assets/fonts/bebasneue_bold-webfont.eot?#iefix') format('embedded-opentype'),
+         url('../assets/fonts/bebasneue_bold-webfont.woff2') format('woff2'),
+         url('../assets/fonts/bebasneue_bold-webfont.woff') format('woff'),
+         url('../assets/fonts/bebasneue_bold-webfont.ttf') format('truetype'),
+         url('../assets/fonts/bebasneue_bold-webfont.svg#bebas_neuebold') format('svg');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+
+/* apply a natural box layout model to all elements */
+*, *:before, *:after {
+  -moz-box-sizing: border-box; -webkit-box-sizing: border-box; box-sizing: border-box;
+}
+
+html{
+	height:100%;
+	-webkit-font-smoothing: antialiased;
+}
+
+td{
+  -moz-box-sizing: content-box; -webkit-box-sizing: content-box; box-sizing: content-box;
+}
+
+body{
+	font-family:"Crimson Text", Helvetica, Arial, sans-serif;
+	height:100%;
+	color:#333;
+	font-size:100%;
+}
+
+section,footer{
+	margin:auto;
+	width:100%;
+
+}
+
+section .inner, footer .inner{
+	max-width:1200px;
+	margin-left:auto;
+	margin-right:auto;
+	padding:4em;
+	overflow:hidden;
+}
+
+	section#donations .inner{
+		padding-bottom:0; /* override due to map bleed */
+	}
+
+#wrapper{
+	padding-top:100vh;
+	margin:auto;
+}
+
+h1{
+	font-size:2.9em;
+	line-height:1.2em;
+	font-family:"Raleway", Georgia, serif;
+	text-transform:uppercase;
+	letter-spacing:0.08em;
+	padding-top:0.5em;
+}
+
+h2{
+	font-family:"Raleway", Georgia, serif;
+	font-size:1.2em;
+	border-bottom:1px solid;
+	padding-bottom:1em;
+	padding-top:0.5em;
+	margin-bottom:1.5em;
+	letter-spacing:0.1em;
+	text-transform:uppercase;
+	line-height:1.5em;
+}
+
+
+
+h3{
+		margin-bottom:1em;
+		margin-top:0.2em;
+	font-family:"Raleway", Georgia, serif;
+	text-transform:uppercase;
+		font-size:1.1em;
+		letter-spacing:0.2em;
+		text-transform: uppercase;
+
+}
+
+h4{
+	font-size:1.5em;
+}
+p{
+	margin-top:1em;
+	margin-bottom:1em;
+	font-size:1.2em;
+	line-height:1.6em;
+}
+
+	@media (max-width: 750px) {
+
+		p{
+			font-size:1em;
+		}
+	}
+
+sup{
+	font-size:0.6em;
+	vertical-align:super;
+	text-transform:lowercase;
+}
+
+strong{
+	font-weight:bold;
+}
+
+img{
+	width:100%;
+}
+
+
+.left{
+	float:left;
+	margin:0 2% 0 0;
+}
+
+.right{
+	float:right;
+	margin:0 0 0 2%;
+}
+
+
+
+
+/*************/
+/**  COVER  **/
+/*************/
+
+#cover{
+	/*background-image:url(hero-image-crop.jpg);*/
+	height:100vh;
+	padding-top:7%;
+	width:100%;
+	z-index:-9999;
+}
+
+
+/*****************/
+/***** TITLE *****/
+/*****************/
+
+
+#title{
+	left:0;
+	width:100%;
+	text-align:center;
+}
+
+	#title h1{
+		font-family:"Crimson Text",Georgia,serif;
+    	font-size: 5em;
+    	letter-spacing:0;
+    	text-transform:none;
+	}
+
+		#title h1::before{
+			content:"";
+			margin:auto;
+			height:1px;
+			background-color:#333;
+			width:60%;
+			margin-bottom:0.3em;
+		}
+
+		#title h1::after{
+			content:"";
+			display:block;
+			margin:auto;
+			height:1.5px;
+			background-color:#333;
+			width:75%;
+			margin-top:0.1em;
+		}
+
+
+
+	#title h2{
+		margin-top:0.6em;
+		text-align:center;
+		font-size:1.5em;
+		border-bottom:0;
+		font-weight:400;
+		font-style:normal;
+	}
+
+
+
+/*******************/
+/** INTRO SECTION **/
+/*******************/
+
+section#intro{
+	background-color:rgba(33,33,33,0.6);
+	color:white;
+	font-family:"Crimson Text", Georgia, serif;
+	line-height:1.7em;
+	border-top:0.6em #9a3820 solid;
+	text-align:center;
+}
+
+	.quotation{
+		font-family:'Crimson Text', Georgia, serif;
+		font-size:2em;
+		line-height:1.4em;
+		font-style:italic;
+		padding:2em;
+		border-top:solid white 1px;
+		border-bottom:solid white 1px;
+		margin-bottom:40px;
+		text-align:center;
+	}
+
+	.attribution{
+		display:block;
+		font-style:normal !important;
+		font-family:"Raleway",Helvetica,Arial,sans-serif;
+		text-transform:uppercase;
+		letter-spacing:0.1em;
+		font-size:0.4em;
+		padding-top:1.5em;
+	}
+
+	cite{
+		font-style:italic;
+	}
+
+	@media (max-width: 750px) {
+
+		.quotation{
+			padding-left:0.3em;
+			padding-right:0.3em;
+			font-size:1.6em;
+			line-height:1.3em;
+		}
+
+		.attribution{
+			font-size:0.5em;
+		}
+
+		#intro-paragraph{
+			font-size:1em;
+		}
+}
+
+
+/****************/
+/** MAP SLIDER **/
+/****************/
+
+section#map{
+	position:relative;
+	background-color:#D2EBFA;
+	max-height:623px;
+	overflow:hidden;
+}
+
+	#map video,#video-placeholder{
+	position:absolute;
+	width:100%;
+	max-width:1100px;
+	right:0;
+	top:0;
+	}
+
+	#map #video0{z-index:10;}
+	#map #video1{z-index:9;}
+	#map #video2{z-index:8;}
+	#map #video3{z-index:7;}
+	#map #video4{z-index:6;}
+	#map #video5{z-index:5;}
+	#map #video6{z-index:4;}
+	#map #video7{z-index:3;}
+	#map #video8{z-index:2;}
+	#map #video9{z-index:1;}
+
+
+/* slider */
+
+#main-slider-space {
+	width:100%;
+	height:100%;
+	margin:auto;
+	z-index:9999;
+	/*background-color:rgba(255,255,255,0.6);*/
+	position:absolute;
+	left:0;
+	right:0;
+	bottom:0;
+	top:0;
+}
+
+.slider{
+	height:100%;
+	z-index:9999;
+
+}
+
+.sssnext{
+	visibility:hidden;
+	background-image:none;
+	position:absolute;
+	right:0;
+	left:auto;
+	top:0;
+	bottom:0;
+	margin:auto;
+	width:2em;
+	background-color:rgba(30,30,30,0.7);
+	z-index:99999;
+	color:white;
+	line-height:2em;
+	text-align:center;
+	font-size:2em;
+	border-radius:0;
+	height:2em;
+	border:0;
+	cursor:pointer;
+
+	transition:all 0.25s;
+
+}
+
+	.sssnext:hover, .sssprev:hover{
+		background-color:rgba(30,30,30,0.9);
+		width:2.3em;
+	}
+
+	.sssnext::before{
+		content:"\2794";
+		color:white;
+		position:absolute;
+		top:0.12em;
+		bottom:0;
+		left:0.05em;
+		right:0;
+		margin:auto;
+	}
+
+	.sssprev::before{
+		content:"\2794";
+		color:white;
+		position:absolute;
+		bottom:0.12em;
+		top:0;
+		left:0.05em;
+		right:0;
+		margin:auto;
+		transform:rotate(180deg);
+	}
+
+.sssprev{
+	visibility:hidden; /* to start */
+	background-image:none;
+	position:absolute;
+	right:auto;
+	left:0;
+	top:0;
+	bottom:0;
+	margin:auto;
+	width:2em;
+	background-color:rgba(30,30,30,0.7);
+	z-index:99999;
+	color:white;
+	line-height:2em;
+	text-align:center;
+	font-size:2em;
+	border-radius:0;
+	height:2em;
+	border:0;
+	cursor:pointer;
+
+	transition:all 0.25s;
+}
+
+.start-button{
+	visibility:visible;
+	font-family:"Raleway",Helvetica,Arial,sans-serif;
+	letter-spacing:0.1em;
+	text-transform:uppercase;
+	font-size:1.1em;
+	display:inline-block;
+	position:static !important;
+	width:8em !important;
+	height:2.3em !important;
+	line-height:2.3em;
+	background-color:#296987;
+}
+
+.start-button:before{
+	display:none;
+}
+
+
+.sss{
+	height:100% !important;
+	margin:auto;
+}
+.slide {
+	height:100%;
+	width:45%;
+	padding:4em 5em 4em 5em;
+	max-width:1200px;
+
+}
+
+	#slide0{
+		width:100%;
+		max-width:1200px;
+		left:0;
+		right:0;
+		margin:auto;
+		padding:4em;
+	}
+
+	#slide0 p:first-of-type{
+		font-family:"Crimson Text", Georgia, serif;
+		margin-top:1em;
+		margin-bottom:1em;
+		font-size:1.2em;
+		line-height:1.6em;
+		border:0;
+	}
+
+	
+	.slide h3{
+		font-family:"Raleway", Helvetica, Arial, sans-serif;
+		text-transform:uppercase;
+		margin-top:0.1em;
+		margin-bottom:0.2em;
+		font-size:1.4em;
+		color:#9a3820;
+		letter-spacing:0.1em;
+	}
+
+	.slide h4{
+		font-family:"Raleway", Helvetica, Arial, sans-serif;
+		margin-bottom:0.5em;
+		font-size:1em;
+		letter-spacing:0;
+	}
+
+	.slide p{
+		font-family:"Crimson Text", Georgia, serif;
+		font-size:1em;
+		line-height:1.5em;
+		margin-bottom:1em;
+		clear:both;
+
+	}
+
+	.slide .caption{
+		font-size:0.8em;
+		display:inline-block;
+		vertical-align: bottom;
+		font-style:italic;
+		width:45%;
+	}
+
+		@media (max-width: 700px) {
+
+				#main-slider-space{
+					width:50%;
+				}
+
+  				.slide p {
+   					line-height:1.4em;
+   					font-size:0.75em;
+  			}
+
+  			#main-slider-space{
+  				position:static;
+  				width:100%;
+  				height:15em;
+  			}
+
+  			video{
+  				width:150px;
+  			}
+		}
+
+	.slide p:first-of-type{
+		border-top:1px solid #68645c;
+		padding-top:1em;
+	}
+
+	.slide img{
+		width:45%;
+		padding-right:1em;
+		display:inline-block;
+	}
+
+
+
+
+/****************/
+/** COMPARISON **/
+/****************/
+
+
+section#timeline{
+	min-height:300px;
+	color:white;
+	overflow:hidden;
+}
+
+	section#timeline p{
+		float:left;
+		width:100%;
+	}
+
+	section#timline{
+
+	}
+
+
+	img.fire-timeline{
+		float:left;
+		width:100%;
+	}
+
+
+			@media (max-width: 750px) {
+
+				img#timeline-left,img#timeline-right{
+					display:none;
+				}
+
+				img#timeline-center{
+					width:100%;
+				}
+
+		}
+
+
+/*****************/
+/**  DONATIONS  **/
+/*****************/
+
+section#donations{
+	background-color:#D2EBFA;
+	color:#333;
+	position:relative;
+	overflow:hidden;
+}
+
+section#donations .text-area{
+}
+
+#donations-1{
+	margin:auto;
+	background-color:#D2EBFA;
+	width:100%;
+	margin:0;
+}
+
+#donations-2{
+	width:100%;
+}
+
+/******************/
+/** FIREPROOFING **/
+/******************/
+
+section#fireproof{
+	overflow:hidden;
+}
+
+section#fireproof h3{
+	font-size:1.5em;
+	letter-spacing:0.1em;
+	margin-top:3em;
+}
+
+section#fireproof p{
+	margin-top:0.7em;
+}
+
+
+
+/*****************/
+/** CONCLUSION  **/
+/*****************/
+
+section#conclusion{
+	overflow:hidden;
+	color:white;
+}
+
+section#conclusion p{
+	text-align:center;
+}
+
+/*****************/
+/** WORKS CITED **/
+/*****************/
+
+section#footer{
+	background-color:#333;
+	color:#DDD;
+	overflow:hidden;
+	border-top:0.6em #9a3820 solid;
+}
+
+
+section#footer li{
+	font-size:0.8em;
+	line-height:1.5em;
+	margin-bottom:1.5em;
+}
+
+
+section#footer .image-section{
+	font-family:"Raleway",Helvetica,Arial,sans-serif;
+	letter-spacing:0.1em;
+	text-transform:uppercase;
+}
+
+
+section#footer a{
+	color:inherit;
+	text-decoration:none;
+	border-bottom:1px dotted #999;
+	overflow-wrap: break-word;
+}
+
+section#footer a:hover{
+	opacity:0.8;
+
+}
+
+section#footer li a{
+	font-style:italic;
+}
+
+section#footer h3{
+	font-size:1.3em;
+	margin-bottom:1.3em;
+}
+
+
+#colophon{
+	clear:both;
+	padding-bottom:4em;
+}
+
+#colophon p{
+	font-size:0.9em;
+	text-align:left;
+	line-height:1.6em;
+}
+
+#colophon p:first-of-type{
+	font-size:1.2em;
+	line-height:1.7em;
+}
+
+#bibliography,#image-credits{
+	width:67%;
+	margin-right:2%;
+	float:left;
+	border-top:6px solid #DDD;
+	padding-top:2em;
+}
+
+#thanks{
+	width:28%;
+	margin-left:2%;
+	float:right;
+	border-top:6px solid #DDD;
+	padding-top:2em;
+
+}
+
+#thanks .name{
+	font-family:"Raleway",Helvetica,Arial,sans-serif;
+	letter-spacing:0.1em;
+	text-transform:uppercase;
+	display:block;
+	font-size:1.1em;
+	margin-bottom:0.3em;
+}
+
+
+			@media (max-width: 500px) {
+				#bibliography{
+					width:100%;
+					float:none;
+					margin:0;
+				}
+
+				#bibliography h3{
+					text-align:center;
+				}
+
+				#thanks{
+					width:100%;
+					float:none;
+					margin:4em 0 0 0;
+					text-align:center;
+				}
+
+
+}
+
